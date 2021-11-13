@@ -1,4 +1,5 @@
-##Splash Page
+## Splash Page
+
 This page displays a navigation with a redirect to either login, signup, or login as a demo user. 
 - `/login` form to login 
 
