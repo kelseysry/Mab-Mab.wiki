@@ -10,4 +10,6 @@ This page displays a navigation with a redirect to either login, signup, or logi
 - `/business` displays all the restaurants 
 - `/business/:businessId` displays page for a single restaurant and the reviews for the restaurant. 
 - `/createBusiness` form to create a restaurant 
-- `/editBusiness
+
+# 404 
+- `/ifNotMatchAboveRoutes` 
