@@ -1,0 +1,5 @@
+- Login, signup with email or username 
+- Explore page shows all restaurants in the database
+- Single restaurant page with full CRUD. A user can create, read, update, and delete a restaurant. 
+- Can add a review for a restaurant with a rating and a picture. When a review is posted, the restaurant page will automatically render the new average rating for the restaurant. 
+- Each restaurant page also displays its location on Google maps. 
